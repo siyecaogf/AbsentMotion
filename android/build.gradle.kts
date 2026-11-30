@@ -14,7 +14,7 @@ val appAbi = providers.gradleProperty("amAbi").getOrElse("arm64-v8a")
 require(appAbi in setOf("arm64-v8a", "x86_64")) { "amAbi must be arm64-v8a or x86_64, not $appAbi" }
 
 android {
-    namespace = "com.sap.siyecao"
+    namespace = "app.absentmotion"
 
     packaging {
         jniLibs { useLegacyPackaging = true }
